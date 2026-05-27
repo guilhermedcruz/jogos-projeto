@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(assets/estradapixel.gif );
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1.h1primeiro{
+    color: white;
+    font-size: 100px;
+    text-align: center;
+}
+p.primeiroP{
+    color: white;
+    font-size: 50px;
+    text-align: center;
+}
+body.body2{
+    background: url(assets/CARROPIXELS.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+p.segundoP{
+    color: black;
+    font-size: 50px;
+    text-align: center;
+}
+h1.segundoh1{
+    color: black;
+    font-size: 100px;
+    text-align: center;
+}
+button.firstbutton{
+    display: block;
+    padding: 20px 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px auto;
+    background-color: burlywood;
+    color: black;
+    font-size: large;
+}
+button.secondbutton{
+    display: block;
+    padding: 10px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px auto;
+    background-color: palevioletred;
+    color: black;
+    font-size: large;
+}
